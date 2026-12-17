@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>김상진 포트폴리오</title>
+
+    <!-- 웹 폰트, 아이콘 -->
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700&display=swap">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+    <link rel="stylesheet" href="css/style.css">
+    <script src="js/script.js" defer></script>
+</head>
+<body>
+
+    <!-- ========== 1. Header : 이름과 메뉴 ========== -->
+    <header class="header">
+        <div class="header-inner">
+            <a href="#hero" class="logo">김상진</a>
+
+            <nav>
+                <ul class="menu" id="menu">
+                    <li><a href="#about">소개</a></li>
+                    <li><a href="#skills">기술</a></li>
+                    <li><a href="#projects">프로젝트</a></li>
+                    <li><a href="#contact">연락처</a></li>
+                </ul>
+            </nav>
+
+            <button class="mode-btn" id="mode-btn">다크 모드</button>
+
+            <!-- 모바일에서만 보이는 햄버거 버튼 -->
+            <button class="hamburger" id="hamburger-btn" aria-label="메뉴 열기">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </header>
+
+    <main>
+
+        <!-- ========== 2. Hero : 첫 화면 ========== -->
+        <section class="hero" id="hero">
+            <div class="hero-text">
+                <p class="hero-job">[희망 직무: 어디든 뽑아만 주신다면 열심히 하겠습니다]</p>
+                <h1>안녕하세요,<br>2023100861 김상진입니다.</h1>
+                <p class="hero-desc">23살 대학생 2학년입니다</p>
+                <div class="hero-btns">
+                    <a href="#projects" class="btn btn-primary">프로젝트 보기</a>
+                    <a href="#contact" class="btn btn-secondary">연락하기</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- ========== 3. About : 소개 ========== -->
+        <section class="section" id="about">
+            <h2>소개</h2>
+            <div class="about">
+                <div class="photo">사진</div>
+
+                <div class="about-text">
+                    <p>일을 맡으면 책임감을 가지고 성공적으로 완료될 수 있게 노력합니다.</p>
+
+                    <!-- 표 -->
+                    <table>
+                        <tr>
+                            <th>학력</th>
+                            <td>삼육대학교 컴퓨터공학과 2학년</td>
+                        </tr>
+                        <tr>
+                            <th>자격증</th>
+                            <td>X</td>
+                        </tr>
+                        <tr>
+                            <th>활동</th>
+                            <td>멋쟁이 사자처럼 수료</td>
+                        </tr>
+                    </table>
+                </div>
+            </div>
+        </section>
+
+        <!-- ========== 4. Skills : 탭 메뉴 ========== -->
+        <section class="section" id="skills">
+            <h2>기술</h2>
+            <div class="tabs">
+                <button class="tab-btn active" data-tab="backend">백엔드</button>
+                <button class="tab-btn" data-tab="frontend">프론트엔드</button>
+                <button class="tab-btn" data-tab="tools">도구</button>
+            </div>
+
+            <div class="panel active" id="backend">
+                <ul class="skill-list">
+                    <li><span class="tag">[기술 이름1]</span> [이 기술로 해 본 일 한 줄1]</li>
+                    <li><span class="tag">[기술 이름2]</span> [이 기술로 해 본 일 한 줄2]</li>
+                    <li><span class="tag">[기술 이름3]</span> [이 기술로 해 본 일 한 줄3]</li>
+                </ul>
+            </div>
+
+            <div class="panel" id="frontend">
+                <ul class="skill-list">
+                    <li><span class="tag">[기술 이름1]</span> [이 기술로 해 본 일 한 줄]</li>
+                    <li><span class="tag">[기술 이름2]</span> [이 기술로 해 본 일 한 줄2]</li>
+                </ul>
+            </div>
+
+            <div class="panel" id="tools">
+                <ul class="skill-list">
+                    <li><span class="tag">[도구 이름1]</span> [어디에 썼는지 한 줄1]</li>
+                    <li><span class="tag">[도구 이름2]</span> [어디에 썼는지 한 줄2]</li>
+                </ul>
+            </div>
+        </section>
+
+        <!-- ========== 5. Projects : 카드 → 모달 ========== -->
+        <section class="section" id="projects">
+            <h2>프로젝트</h2>
+            <div class="cards">
+
+                <article class="card"
+                    data-title="[프로젝트 1]"
+                    data-period="[기간, 인원]"
+                    data-role="[맡은 역할]"
+                    data-stack="[사용 기술과 선택한 이유]"
+                    data-problem="[어려웠던 점과 해결한 과정]"
+                    data-link="#">
+                    <div class="thumb">대표 이미지</div>
+                    <h3>[프로젝트 1]</h3>
+                    <p>[무엇을 왜 만들었는지]</p>
+                    <button class="card-btn">자세히 보기</button>
+                </article>
+
+                <article class="card"
+                    data-title="[프로젝트 2]"
+                    data-period="[기간, 인원]"
+                    data-role="[맡은 역할]"
+                    data-stack="[사용 기술과 선택한 이유]"
+                    data-problem="[어려웠던 점과 해결한 과정]"
+                    data-link="#">
+                    <div class="thumb">대표 이미지</div>
+                    <h3>[프로젝트 2]</h3>
+                    <p>[무엇을 왜 만들었는지]</p>
+                    <button class="card-btn">자세히 보기</button>
+                </article>
+
+                <article class="card"
+                    data-title="[프로젝트 3]"
+                    data-period="[기간, 인원]"
+                    data-role="[맡은 역할]"
+                    data-stack="[사용 기술과 선택한 이유]"
+                    data-problem="[어려웠던 점과 해결한 과정]"
+                    data-link="#">
+                    <div class="thumb">대표 이미지</div>
+                    <h3>[프로젝트 3]</h3>
+                    <p>[무엇을 왜 만들었는지]</p>
+                    <button class="card-btn">자세히 보기</button>
+                </article>
+
+            </div>
+        </section>
+
+        <!-- ========== 6. Contact : 연락처 ========== -->
+        <section class="section" id="contact">
+            <h2>연락처</h2>
+            <p>[연락을 부탁하는 한 줄]</p>
+            <ul class="contact-list">
+                <li><a href="#"><i class="fa-solid fa-envelope"></i> [이메일]</a></li>
+                <li><a href="#"><i class="fa-brands fa-github"></i> [깃허브]</a></li>
+                <li><a href="#"><i class="fa-solid fa-pen"></i> [블로그]</a></li>
+            </ul>
+        </section>
+
+    </main>
+
+    <!-- ========== 모달 : 평소에는 숨어 있는 상세 창 ========== -->
+    <div class="overlay" id="modal">
+        <div class="modal-box">
+            <button class="close" aria-label="닫기">✕</button>
+            <h3 id="m-title"></h3>
+            <table>
+                <tr>
+                    <th>기간</th>
+                    <td id="m-period"></td>
+                </tr>
+                <tr>
+                    <th>역할</th>
+                    <td id="m-role"></td>
+                </tr>
+                <tr>
+                    <th>기술</th>
+                    <td id="m-stack"></td>
+                </tr>
+                <tr>
+                    <th>문제 해결</th>
+                    <td id="m-problem"></td>
+                </tr>
+            </table>
+            <a href="#" class="btn btn-primary" id="m-link">깃허브에서 보기</a>
+        </div>
+    </div>
+
+</body>
+</html>

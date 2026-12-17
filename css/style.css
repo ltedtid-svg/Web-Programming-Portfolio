@@ -1,0 +1,442 @@
+/* ========== 색 모음 ==========*/
+:root {
+    --bg: #ffffff;          /* 페이지 배경 */
+    --box: #f3f6f5;         /* 카드, 표 제목 배경 */
+    --text: #1c2422;        /* 본문 글자 */
+    --sub: #56625f;         /* 보조 글자 */
+    --line: #d9e0de;        /* 테두리 */
+    --point: #0b6b57;       /* 포인트색 */
+    --point-text: #ffffff;  /* 포인트색 위의 글자 */
+}
+
+body.dark {
+    --bg: #151b1a;
+    --box: #202927;
+    --text: #e8eeec;
+    --sub: #a5b2ae;
+    --line: #35413e;
+    --point: #5cc9ac;
+    --point-text: #10201c;
+}
+
+/* ========== 기본 설정 ========== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;    
+}
+
+body {
+    font-family: 'Noto Sans KR', 'Malgun Gothic', sans-serif;
+    line-height: 1.7;
+    color: var(--text);
+    background-color: var(--bg);
+    word-break: keep-all;       
+    transition: 0.3s;
+}
+
+a {
+    color: inherit;
+    text-decoration: none;
+}
+
+ul {
+    list-style: none;
+}
+
+button {
+    font-family: inherit;
+    font-size: 1rem;
+    color: inherit;
+    background: none;
+    border: none;
+    cursor: pointer;
+}
+
+.header {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    background-color: var(--bg);
+    border-bottom: 1px solid var(--line);
+    z-index: 10;
+}
+
+.header-inner {
+    display: flex;
+    align-items: center;
+    gap: 24px;
+    max-width: 1000px;
+    height: 64px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+.logo {
+    font-size: 1.2rem;
+    font-weight: 700;
+    margin-right: auto;
+}
+
+.menu {
+    display: flex;
+    gap: 24px;
+}
+
+.menu a:hover {
+    color: var(--point);
+}
+
+.mode-btn {
+    padding: 4px 12px;
+    font-size: 0.9rem;
+    border: 1px solid var(--line);
+    border-radius: 6px;
+}
+
+.hamburger {
+    display: none; 
+    flex-direction: column;
+    justify-content: space-between;
+    width: 28px;
+    height: 20px;
+}
+
+.hamburger span {
+    display: block;
+    width: 100%;
+    height: 3px;
+    background-color: var(--text);
+}
+
+.hero {
+    display: flex;
+    align-items: center;
+    max-width: 1000px;
+    min-height: 90vh;
+    margin: 0 auto;
+    padding: 64px 20px 0;
+}
+
+.hero-text {
+    animation: fadeUp 0.8s ease-out;
+}
+
+@keyframes fadeUp {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.hero-job {
+    font-weight: 700;
+    color: var(--point);
+}
+
+.hero h1 {
+    font-size: 3.5rem;
+    line-height: 1.3;
+    margin: 12px 0 20px;
+}
+
+.hero-desc {
+    font-size: 1.2rem;
+    color: var(--sub);
+}
+
+.hero-btns {
+    display: flex;
+    gap: 12px;
+    margin-top: 32px;
+}
+
+.btn {
+    display: inline-block;
+    padding: 10px 22px;
+    font-weight: 500;
+    border: 1px solid var(--point);
+    border-radius: 6px;
+    transition: 0.3s;
+}
+
+.btn-primary {
+    color: var(--point-text);
+    background-color: var(--point);
+}
+
+.btn-secondary {
+    color: var(--point);
+}
+
+.btn:hover {
+    opacity: 0.8;
+}
+
+.section {
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 100px 20px 40px;
+}
+
+.section h2 {
+    font-size: 2rem;
+    margin-bottom: 28px;
+}
+
+.about {
+    display: flex;
+    gap: 40px;
+}
+
+.photo {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-shrink: 0;
+    width: 200px;
+    height: 240px;
+    object-fit: cover;
+    color: var(--sub);
+    background-color: var(--box);
+    border-radius: 8px;
+}
+
+.about-text {
+    flex: 1;
+}
+
+table {
+    width: 100%;
+    margin-top: 24px;
+    border-collapse: collapse;
+}
+
+th,
+td {
+    padding: 12px;
+    text-align: left;
+    border-bottom: 1px solid var(--line);
+}
+
+th {
+    width: 100px;
+    font-weight: 700;
+}
+
+.tabs {
+    display: flex;
+    border-bottom: 1px solid var(--line);
+}
+
+.tab-btn {
+    padding: 10px 20px;
+    color: var(--sub);
+    border-bottom: 3px solid transparent;
+}
+
+.tab-btn.active {
+    font-weight: 700;
+    color: var(--point);
+    border-bottom-color: var(--point);
+}
+
+.panel {
+    display: none;
+}
+
+.panel.active {
+    display: block;
+}
+
+.skill-list li {
+    padding: 14px 0;
+    border-bottom: 1px solid var(--line);
+}
+
+.tag {
+    display: inline-block;
+    min-width: 120px;
+    margin-right: 12px;
+    font-weight: 700;
+}
+
+
+.cards {
+    display: flex;
+    gap: 24px;
+}
+
+.card {
+    flex: 1;
+    padding: 20px;
+    background-color: var(--box);
+    border-radius: 8px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.12);
+}
+
+.thumb {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 150px;
+    margin-bottom: 16px;
+    color: var(--sub);
+    background-color: var(--bg);
+    border-radius: 6px;
+}
+
+.card p {
+    margin: 6px 0 14px;
+    color: var(--sub);
+}
+
+.card-btn {
+    font-weight: 700;
+    color: var(--point);
+}
+
+.contact-list {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px 32px;
+    margin-top: 20px;
+}
+
+.contact-list a:hover {
+    color: var(--point);
+}
+
+.contact-list i {
+    margin-right: 6px;
+    color: var(--point);
+}
+
+.overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+    background-color: rgba(0, 0, 0, 0.5);
+    opacity: 0; 
+    visibility: hidden;
+    transition: 0.3s;
+    z-index: 20;
+}
+
+.overlay.show {
+    opacity: 1;
+    visibility: visible;
+}
+
+.modal-box {
+    position: relative;
+    width: 100%;
+    max-width: 600px;
+    max-height: 90%;
+    overflow-y: auto;
+    padding: 32px;
+    background-color: var(--bg);
+    border-radius: 10px;
+    transform: translateY(30px);
+    transition: 0.3s;
+}
+
+.overlay.show .modal-box {
+    transform: translateY(0);
+}
+
+.modal-box h3 {
+    font-size: 1.5rem;
+    padding-right: 40px;
+}
+
+.modal-box .btn {
+    margin-top: 24px;
+}
+
+.close {
+    position: absolute;
+    top: 20px;
+    right: 20px;
+    width: 40px;
+    height: 40px;
+    font-size: 1.2rem;
+}
+
+@media (max-width: 768px) {
+    .header-inner {
+        gap: 16px;
+    }
+
+    .hamburger {
+        display: flex;
+    }
+
+    .menu {
+        display: none;
+        flex-direction: column;
+        gap: 0;
+        position: absolute;     
+        top: 100%;
+        left: 0;
+        width: 100%;
+        background-color: var(--bg);
+        border-bottom: 1px solid var(--line);
+    }
+
+    .menu.active {
+        display: flex;
+    }
+
+    .menu a {
+        display: block;
+        padding: 14px 20px;
+        border-top: 1px solid var(--line);
+    }
+
+    .hero h1 {
+        font-size: 2.3rem;
+    }
+
+    .about,
+    .cards {
+        flex-direction: column;
+    }
+
+    .section {
+        padding-top: 88px;
+    }
+
+    .tab-btn {
+        padding: 10px 14px;
+    }
+
+    th {
+        width: 84px;
+    }
+
+    .modal-box {
+        padding: 24px 20px;
+    }
+}
